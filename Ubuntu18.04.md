@@ -32,7 +32,7 @@ apt install gnome-encfs-manager
 # Use cryptonite on Android to decrypt encrypted files
 
 # Networking (VPN, wifi hotspot, etc.)
-apt install network-manager-openvpn network-manager-vpnc
+apt install network-manager-openvpn network-manager-vpnc network-manager-vpnc-gnome
 apt install hostapd # if you want to create a wifi access point
 
 # Gnome shell extensions and appindicators
